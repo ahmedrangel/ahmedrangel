@@ -94,6 +94,11 @@ La Chorrera, Panama \
 [![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://ubuntu.com/)
 [![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)](https://ubuntu.com/)
 
+### **AI Tools**
+[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)](https://github.com/features/copilot/)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claudecode&logoColor=black)](https://claude.com/product/claude-code/)
+[![Kiro](https://img.shields.io/badge/Kiro-9147ff?style=for-the-badge&logo=kiro&logoColor=white)](https://kiro.dev/)
+
 ### **APIs I've worked with**
 [![cloudflare-api](https://img.shields.io/badge/Cloudflare%20api-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)](https://developers.cloudflare.com/api/)
 [![twitch-api](https://img.shields.io/badge/Twitch%20api-9146FF.svg?style=for-the-badge&logo=Twitch&logoColor=white)](https://dev.twitch.tv/)
